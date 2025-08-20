@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人问候卡片生成器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 头部区域 -->
+    <header class="header">
+        <h1 class="title">个人问候卡片生成器</h1>
+        <p class="subtitle">输入您的姓名，生成专属的问候卡片</p>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main-container">
+        <!-- 输入区域 -->
+        <section class="input-section">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="nameInput" 
+                    class="name-input" 
+                    placeholder="请输入您的姓名"
+                    maxlength="20"
+                >
+                <button id="generateBtn" class="generate-btn">
+                    生成我的问候卡片
+                </button>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+        </section>
+
+        <!-- 卡片展示区域 -->
+        <section class="card-section">
+            <div id="greetingCard" class="greeting-card hidden">
+                <div class="card-content">
+                    <h2 id="greetingText" class="greeting-text"></h2>
+                    <p class="card-subtitle">祝您今天愉快！</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部区域 -->
+    <footer class="footer">
+        <p>&copy; 个人问候卡片生成器</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
